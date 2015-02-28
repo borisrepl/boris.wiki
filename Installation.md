@@ -29,3 +29,19 @@ code to master, ever.
     git clone git://github.com/d11wtq/boris.git
     cd boris
     ./bin/boris
+
+### 4. Build your own phar
+
+You can also build a PHAR file using [Box](http://box-project.org/):
+
+    box build
+
+This will create a `boris.phar` file. Feel free to move it into your bin
+directory:
+
+    chmod +x boris.phar
+    mv boris.phar /usr/local/bin/boris
+
+### Pro Tip
+
+Add boris to your $PATH for easy access.
