@@ -18,7 +18,7 @@ For use with composer.
   
 Can be installed globally via:
   
-    composer global require 'borisrepl/boris=1.0.*'
+    composer global require "d11wtq/boris"
     ~/.composer/vendor/bin/boris
 
 ### 3. Directly from this repo
