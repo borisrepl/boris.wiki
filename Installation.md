@@ -14,7 +14,7 @@ Simply download it and run it.
 
 For use with composer.
 
-  - https://packagist.org/packages/borisrepl/boris
+  - https://packagist.org/packages/d11wtq/boris
   
 Can be installed globally via:
   
